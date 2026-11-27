@@ -1,0 +1,2 @@
+# Preserve exact ClickOnce bytes: manifests contain file hashes.
+* -text
